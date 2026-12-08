@@ -14,6 +14,13 @@ const ARTICLES: {
 }[] = [
   {
     outlet: 'PRLog',
+    date: 'December 6, 2026',
+    title: 'HomeReach Reaches Over 640 Families in Essex County, Advancing Affordable Housing Accessibility',
+    summary: 'Press release on Home Reach passing 640 families served across Essex County since launch, and its plans to work with municipal officials and housing organizations as it grows.',
+    url: 'https://www.prlog.org/13188010-homereach-reaches-over-640-families-in-essex-county-advancing-affordable-housing-accessibility.html',
+  },
+  {
+    outlet: 'PRLog',
     date: 'September 28, 2026',
     title: 'HomeReach Launches Free Tool to Simplify Affordable Housing Search in Essex County',
     summary: 'Press release announcing the launch of Home Reach and how it helps Essex County residents find affordable housing they qualify for.',
